@@ -9,7 +9,7 @@ export function SiteFooter() {
         <nav className="footer-buttons" aria-label="Thông tin liên hệ">
           <a className="platform-button" href="tel:0367832744">☎ 0367 832 744</a>
           <a className="platform-button" href="mailto:tahung98svtybg@gmail.com">✉ Email</a>
-          <span className="platform-button">⌖ TP. Thủ Đức, TP.HCM</span>
+          <span className="platform-button">⌖ Phường Hiệp Bình, TP.HCM</span>
         </nav>
         <p>© {new Date().getFullYear()} Tạ Văn Hưng • PHP Developer</p>
       </div>

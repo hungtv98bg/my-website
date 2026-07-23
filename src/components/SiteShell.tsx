@@ -1,6 +1,7 @@
 import Image from "next/image";
 import type { ReactNode } from "react";
 import { ThemeControls } from "./ThemeControls";
+import { VisualEffects } from "./VisualEffects";
 
 const navItems = [
   ["👤", "Giới thiệu", "#gioi-thieu"],
@@ -23,6 +24,7 @@ function Brand() {
 export function SiteShell({ children }: { children: ReactNode }) {
   return (
     <div className="site-layout">
+      <VisualEffects />
       <header className="mobile-navbar">
         <Brand />
         <div className="mobile-navbar-actions">
@@ -54,7 +56,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
           <span>Nam • 25/10/1998</span>
           <a href="tel:0367832744">0367 832 744</a>
           <a href="mailto:tahung98svtybg@gmail.com">tahung98svtybg@gmail.com</a>
-          <span>17A Đường Số 1, Hiệp Bình Chánh, TP. Thủ Đức, TP.HCM</span>
+          <span>17A Đường Số 1, khu phố 37, Phường Hiệp Bình, TP.HCM</span>
         </section>
       </aside>
 
