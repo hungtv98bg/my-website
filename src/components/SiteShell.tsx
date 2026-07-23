@@ -1,23 +1,25 @@
 import Image from "next/image";
+import Link from "next/link";
 import type { ReactNode } from "react";
 import { ThemeControls } from "./ThemeControls";
 import { VisualEffects } from "./VisualEffects";
 
 const navItems = [
-  ["👤", "Giới thiệu", "#gioi-thieu"],
-  ["💼", "Kinh nghiệm", "#kinh-nghiem"],
-  ["🚀", "Dự án", "#du-an"],
-  ["🧩", "Kỹ năng", "#ky-nang"],
-  ["🎓", "Học vấn", "#hoc-van"],
-  ["✉️", "Liên hệ", "#lien-he"],
+  ["👤", "Giới thiệu", "/#gioi-thieu"],
+  ["💼", "Kinh nghiệm", "/#kinh-nghiem"],
+  ["🚀", "Dự án", "/#du-an"],
+  ["🧩", "Kỹ năng", "/#ky-nang"],
+  ["🎓", "Học vấn", "/#hoc-van"],
+  ["✍️", "Blog", "/blog"],
+  ["✉️", "Liên hệ", "/#lien-he"],
 ] as const;
 
 function Brand() {
   return (
-    <a className="brand" href="#gioi-thieu">
+    <Link className="brand" href="/#gioi-thieu">
       <Image alt="" height={28} src="/images/cv-extract-4.png" width={28} />
       <span>Tạ Văn Hưng</span>
-    </a>
+    </Link>
   );
 }
 
