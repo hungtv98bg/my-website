@@ -1,0 +1,257 @@
+- generic [ref=e5]:
+  - banner [ref=e6]:
+    - link "tania.dev Tania Rascia" [ref=e9] [cursor=pointer]:
+      - /url: /
+      - img "tania.dev" [ref=e11]
+      - generic [ref=e12]: Tania Rascia
+    - generic [ref=e14]:
+      - navigation [ref=e15]:
+        - link [ref=e16] [cursor=pointer]:
+          - /url: /blog/
+          - img "Blog" [ref=e17]
+          - text: Blog
+        - link [ref=e18] [cursor=pointer]:
+          - /url: /notes/
+          - img "Notes" [ref=e19]
+          - text: Notes
+        - link [ref=e20] [cursor=pointer]:
+          - /url: /projects/
+          - img "Projects" [ref=e21]
+          - text: Projects
+        - link [ref=e22] [cursor=pointer]:
+          - /url: /me/
+          - img "About Me" [ref=e23]
+          - text: About Me
+      - navigation [ref=e24]:
+        - button [ref=e25] [cursor=pointer]
+        - generic [ref=e32]:
+          - button [ref=e33] [cursor=pointer]
+          - generic: Color
+        - link "bsky.app" [ref=e35] [cursor=pointer]:
+          - /url: https://bsky.app/profile/tania.dev
+          - img "bsky.app social icon" [ref=e37]
+  - generic [ref=e42]:
+    - main [ref=e44]:
+      - generic [ref=e46]:
+        - generic [ref=e47]:
+          - heading "Hey, I'm Tania!" [level=1] [ref=e48]
+          - paragraph [ref=e49]:
+            - text: I'm a software engineer, open-source creator, and former professional chef. I've been making websites since 1998 and
+            - link "writing on this blog" [ref=e50] [cursor=pointer]:
+              - /url: /blog/
+            - text: for over ten years!
+          - paragraph [ref=e51]: Everything on this site is written by me, not AI.
+          - paragraph [ref=e52]:
+            - link "About Me" [ref=e53] [cursor=pointer]:
+              - /url: /me/
+            - link "Email Newsletter" [ref=e54] [cursor=pointer]:
+              - /url: https://taniarascia.substack.com
+        - img "RAM Ram" [ref=e56]
+      - generic [ref=e57]:
+        - generic [ref=e58]:
+          - heading "Icon Blog" [level=2] [ref=e59]:
+            - img "Icon" [ref=e60]
+            - generic [ref=e61]: Blog
+          - generic [ref=e62]: Guides, references, and tutorials.
+        - generic [ref=e63]:
+          - link "March 31 Enabling Apache ECharts in React for Data Visualization" [ref=e64] [cursor=pointer]:
+            - /url: /apache-echarts-react/
+            - time [ref=e65]: March 31
+            - generic [ref=e66]: Enabling Apache ECharts in React for Data Visualization
+          - link "October 19 Creating a Keyboard Shortcut Hook in React (Deep Dive)" [ref=e68] [cursor=pointer]:
+            - /url: /keyboard-shortcut-hook-react/
+            - time [ref=e69]: October 19
+            - generic [ref=e70]: Creating a Keyboard Shortcut Hook in React (Deep Dive)
+          - link "October 9 HTML Tables with Horizontal Scroll and Sticky Headers" [ref=e72] [cursor=pointer]:
+            - /url: /horizontal-scroll-fixed-headers-table/
+            - time [ref=e73]: October 9
+            - generic [ref=e74]: HTML Tables with Horizontal Scroll and Sticky Headers
+          - link "February 15 How to Use WebSockets in a Redux Application" [ref=e76] [cursor=pointer]:
+            - /url: /websockets-in-redux/
+            - time [ref=e77]: February 15
+            - generic [ref=e78]: How to Use WebSockets in a Redux Application
+          - link "January 27 Understanding the GraphQL Type System" [ref=e80] [cursor=pointer]:
+            - /url: /graphql-type-system/
+            - time [ref=e81]: January 27
+            - generic [ref=e82]: Understanding the GraphQL Type System
+      - generic [ref=e84]:
+        - generic [ref=e85]:
+          - heading "Icon Notes" [level=2] [ref=e86]:
+            - img "Icon" [ref=e87]
+            - generic [ref=e88]: Notes
+          - generic [ref=e89]: Life, music, projects, and everything else.
+        - generic [ref=e90]:
+          - 'link "March 27 Year in Review: 2024 into 2025" [ref=e91] [cursor=pointer]':
+            - /url: /2024-into-2025/
+            - time [ref=e92]: March 27
+            - generic [ref=e93]: "Year in Review: 2024 into 2025"
+          - 'link "December 1 Redesign: Version 7.0: Sidebars, light-dark, and Bluesky" [ref=e95] [cursor=pointer]':
+            - /url: /redesign-version-7/
+            - time [ref=e96]: December 1
+            - generic [ref=e97]: "Redesign: Version 7.0: Sidebars, light-dark, and Bluesky"
+          - 'link "January 20 Year in Review: 2023 into 2024" [ref=e99] [cursor=pointer]':
+            - /url: /2023-into-2024/
+            - time [ref=e100]: January 20
+            - generic [ref=e101]: "Year in Review: 2023 into 2024"
+          - 'link "January 2 Year in Review: 2022 into 2023" [ref=e103] [cursor=pointer]':
+            - /url: /2022-into-2023/
+            - time [ref=e104]: January 2
+            - generic [ref=e105]: "Year in Review: 2022 into 2023"
+          - link "December 29 The Lore of Animorphs (an Ode)" [ref=e107] [cursor=pointer]:
+            - /url: /animorphs/
+            - time [ref=e108]: December 29
+            - generic [ref=e109]: The Lore of Animorphs (an Ode)
+      - generic [ref=e111]:
+        - generic [ref=e112]:
+          - heading "Deep Dives" [level=2] [ref=e113]
+          - generic [ref=e115]: Long-form tutorials on a variety of development topics.
+        - generic [ref=e116]:
+          - link "Thumbnail An Introduction to GraphQL" [ref=e117] [cursor=pointer]:
+            - /url: /introduction-to-graphql/
+            - img "Thumbnail" [ref=e120]
+            - generic [ref=e121]: An Introduction to GraphQL
+          - link "Thumbnail How to Structure and Organize a React Application" [ref=e122] [cursor=pointer]:
+            - /url: /react-architecture-directory-structure/
+            - img "Thumbnail" [ref=e125]
+            - generic [ref=e126]: How to Structure and Organize a React Application
+          - link "Thumbnail How to Set Up webpack 5 From Scratch" [ref=e127] [cursor=pointer]:
+            - /url: /how-to-use-webpack/
+            - img "Thumbnail" [ref=e130]
+            - generic [ref=e131]: How to Set Up webpack 5 From Scratch
+          - link "Thumbnail The Event Loop, Callbacks, Promises, and Async/Await in JavaScript" [ref=e132] [cursor=pointer]:
+            - /url: /asynchronous-javascript-event-loop-callbacks-promises-async-await/
+            - img "Thumbnail" [ref=e135]
+            - generic [ref=e136]: The Event Loop, Callbacks, Promises, and Async/Await in JavaScript
+          - link "Thumbnail How to Use Redux and React" [ref=e137] [cursor=pointer]:
+            - /url: /redux-react-guide/
+            - img "Thumbnail" [ref=e140]
+            - generic [ref=e141]: How to Use Redux and React
+          - link "Thumbnail How to Set up a Mac for Development" [ref=e142] [cursor=pointer]:
+            - /url: /setting-up-a-brand-new-mac-for-development/
+            - img "Thumbnail" [ref=e145]
+            - generic [ref=e146]: How to Set up a Mac for Development
+          - link "Thumbnail A Complete Guide to CSS Concepts and Fundamentals" [ref=e147] [cursor=pointer]:
+            - /url: /overview-of-css-concepts/
+            - img "Thumbnail" [ref=e150]
+            - generic [ref=e151]: A Complete Guide to CSS Concepts and Fundamentals
+          - link "Thumbnail How to Use Vue, the JavaScript Framework" [ref=e152] [cursor=pointer]:
+            - /url: /getting-started-with-vue/
+            - img "Thumbnail" [ref=e155]
+            - generic [ref=e156]: How to Use Vue, the JavaScript Framework
+          - link "Thumbnail Everything I Know as a Software Developer Without a Degree (2019)" [ref=e157] [cursor=pointer]:
+            - /url: /everything-i-know-as-a-software-developer-without-a-degree/
+            - img "Thumbnail" [ref=e160]
+            - generic [ref=e161]: Everything I Know as a Software Developer Without a Degree (2019)
+          - link "Thumbnail How to Use React, the JavaScript Framework" [ref=e162] [cursor=pointer]:
+            - /url: /getting-started-with-react/
+            - img "Thumbnail" [ref=e165]
+            - generic [ref=e166]: How to Use React, the JavaScript Framework
+          - 'link "Thumbnail Design for Developers: Specific Steps to Improve Your Website Design" [ref=e167] [cursor=pointer]':
+            - /url: /design-for-developers/
+            - img "Thumbnail" [ref=e170]
+            - generic [ref=e171]: "Design for Developers: Specific Steps to Improve Your Website Design"
+          - link "Thumbnail How to Use the Command Line in Linux and macOS" [ref=e172] [cursor=pointer]:
+            - /url: /how-to-use-the-command-line-for-apple-macos-and-linux/
+            - img "Thumbnail" [ref=e175]
+            - generic [ref=e176]: How to Use the Command Line in Linux and macOS
+      - generic [ref=e177]:
+        - generic [ref=e178]:
+          - heading "Icon Projects" [level=2] [ref=e179]:
+            - img "Icon" [ref=e180]
+            - generic [ref=e181]: Projects
+          - generic [ref=e182]: Open-source projects I've worked on over the years.
+        - generic [ref=e183]:
+          - generic [ref=e184]:
+            - time [ref=e185]: "2022"
+            - link "Keyboard Accordion" [ref=e186] [cursor=pointer]:
+              - /url: https://github.com/taniarascia/accordion
+            - paragraph [ref=e187]: Play the accordion online!
+            - generic [ref=e188]:
+              - link "Article" [ref=e189] [cursor=pointer]:
+                - /url: /musical-instrument-web-audio-api/
+              - link "Demo" [ref=e190] [cursor=pointer]:
+                - /url: https://www.keyboardaccordion.com
+              - link "Source" [ref=e191] [cursor=pointer]:
+                - /url: https://github.com/taniarascia/accordion
+          - generic [ref=e192]:
+            - time [ref=e193]: "2020"
+            - link "TakeNote" [ref=e194] [cursor=pointer]:
+              - /url: https://github.com/taniarascia/takenote
+            - paragraph [ref=e195]: Open source notes app
+            - generic [ref=e196]:
+              - link "Article" [ref=e197] [cursor=pointer]:
+                - /url: /building-takenote/
+              - link "Demo" [ref=e198] [cursor=pointer]:
+                - /url: https://takenote.dev
+              - link "Source" [ref=e199] [cursor=pointer]:
+                - /url: https://github.com/taniarascia/takenote
+          - generic [ref=e200]:
+            - time [ref=e201]: "2019"
+            - link "Chip8" [ref=e202] [cursor=pointer]:
+              - /url: https://github.com/taniarascia/chip8
+            - paragraph [ref=e203]: Retro game emulator
+            - generic [ref=e204]:
+              - link "Article" [ref=e205] [cursor=pointer]:
+                - /url: /writing-an-emulator-in-javascript-chip8/
+              - link "Demo" [ref=e206] [cursor=pointer]:
+                - /url: https://taniarascia.github.io/chip8
+              - link "Source" [ref=e207] [cursor=pointer]:
+                - /url: https://github.com/taniarascia/chip8
+          - generic [ref=e208]:
+            - time [ref=e209]: "2021"
+            - link "Sokoban" [ref=e210] [cursor=pointer]:
+              - /url: https://github.com/taniarascia/sokoban
+            - paragraph [ref=e211]: Web-based Sokoban
+            - generic [ref=e212]:
+              - link "Article" [ref=e213] [cursor=pointer]:
+                - /url: /sokoban-game/
+              - link "Demo" [ref=e214] [cursor=pointer]:
+                - /url: https://taniarascia.github.io/sokoban
+              - link "Source" [ref=e215] [cursor=pointer]:
+                - /url: https://github.com/taniarascia/sokoban
+          - generic [ref=e216]:
+            - time [ref=e217]: "2015"
+            - link "New Moon" [ref=e218] [cursor=pointer]:
+              - /url: https://github.com/taniarascia/new-moon
+            - paragraph [ref=e219]: Your new favorite theme
+            - generic [ref=e220]:
+              - link "Demo" [ref=e221] [cursor=pointer]:
+                - /url: https://taniarascia.github.io/new-moon
+              - link "Source" [ref=e222] [cursor=pointer]:
+                - /url: https://github.com/taniarascia/new-moon
+          - generic [ref=e223]:
+            - time [ref=e224]: "2019"
+            - link "Snek" [ref=e225] [cursor=pointer]:
+              - /url: https://github.com/taniarascia/snek
+            - paragraph [ref=e226]: A terminal-based Snake
+            - generic [ref=e227]:
+              - link "Article" [ref=e228] [cursor=pointer]:
+                - /url: /snake-game-in-javascript/
+              - generic [ref=e229] [cursor=pointer]: Demo
+              - link "Source" [ref=e230] [cursor=pointer]:
+                - /url: https://github.com/taniarascia/snek
+    - contentinfo [ref=e231]:
+      - generic [ref=e232]:
+        - navigation [ref=e233]:
+          - link "Email signup" [ref=e234] [cursor=pointer]:
+            - /url: https://taniarascia.substack.com
+          - link "RSS feed" [ref=e235] [cursor=pointer]:
+            - /url: https://www.taniarascia.com/rss.xml
+          - link "Bluesky" [ref=e236] [cursor=pointer]:
+            - /url: https://bsky.app/profile/tania.dev
+          - link "Buy me a coffee" [ref=e237] [cursor=pointer]:
+            - /url: https://ko-fi.com/taniarascia
+        - navigation [ref=e238]:
+          - link "Gatsby Gatsby" [ref=e239] [cursor=pointer]:
+            - /url: https://www.gatsbyjs.org
+            - img "Gatsby" [ref=e240]
+            - generic [ref=e241]: Gatsby
+          - link "GitHub GitHub" [ref=e242] [cursor=pointer]:
+            - /url: https://github.com/taniarascia
+            - img "GitHub" [ref=e243]
+            - generic [ref=e244]: GitHub
+          - link "Netlify Netlify" [ref=e245] [cursor=pointer]:
+            - /url: https://www.netlify.com
+            - img "Netlify" [ref=e246]
+            - generic [ref=e247]: Netlify
+        - generic [ref=e248]: Made with ❤️ by Tania Rascia

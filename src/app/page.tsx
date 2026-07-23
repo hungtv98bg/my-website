@@ -1,9 +1,22 @@
+import { DeepDives } from "@/components/DeepDives";
+import { CareerProjects } from "@/components/CareerProjects";
+import { Hero } from "@/components/Hero";
+import { PostSections } from "@/components/PostSections";
+import { Projects } from "@/components/Projects";
+import { SiteFooter } from "@/components/SiteFooter";
+import { SiteShell } from "@/components/SiteShell";
+
 export default function Home() {
   return (
-    <main className="flex min-h-screen items-center justify-center">
-      <p className="text-muted-foreground">
-        Clone target not yet built. Run <code className="font-mono text-foreground">/clone-website</code> to start.
-      </p>
-    </main>
+    <SiteShell>
+      <main className="main-content">
+        <Hero />
+        <PostSections />
+        <CareerProjects />
+        <DeepDives />
+        <Projects />
+      </main>
+      <SiteFooter />
+    </SiteShell>
   );
 }
