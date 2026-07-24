@@ -17,7 +17,9 @@ const navItems = [
 function Brand() {
   return (
     <Link className="brand" href="/#gioi-thieu">
-      <Image alt="" height={28} src="/images/cv-extract-4.png" width={28} />
+      <span className="brand-logo">
+        <Image alt="" height={36} src="/images/logo.png" width={36} />
+      </span>
       <span>Tạ Văn Hưng</span>
     </Link>
   );

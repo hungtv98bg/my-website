@@ -21,12 +21,13 @@ export function Hero() {
       </div>
       <div className="hero-image-wrap profile-image-wrap">
         <Image
-          alt="Ảnh chân dung Tạ Văn Hưng"
+          alt="Logo và ảnh đại diện Tạ Văn Hưng"
           className="hero-image profile-image"
-          height={300}
+          height={600}
           priority
-          src="/images/cv-extract-4.png"
-          width={300}
+          sizes="(min-width: 800px) 280px, 150px"
+          src="/images/logo.png"
+          width={600}
         />
       </div>
     </section>

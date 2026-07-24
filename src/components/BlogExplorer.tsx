@@ -3,7 +3,7 @@
 import { ArrowUpRight, Clock3, Search, Sparkles } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
-import { useEffect, useMemo, useState } from "react";
+import { useMemo, useState } from "react";
 import type { BlogPost } from "@/lib/blog-posts";
 
 export function BlogExplorer({ posts }: { posts: BlogPost[] }) {
@@ -18,25 +18,6 @@ export function BlogExplorer({ posts }: { posts: BlogPost[] }) {
       (!q || `${post.title} ${post.excerpt} ${post.tags.join(" ")}`.toLocaleLowerCase("vi").includes(q))
     );
   }, [category, posts, query]);
-
-  useEffect(() => {
-    const cards = document.querySelectorAll<HTMLElement>(".blog-card");
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      cards.forEach((card) => card.classList.add("is-revealed"));
-      return;
-    }
-    const observer = new IntersectionObserver(
-      (entries) => entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("is-revealed");
-          observer.unobserve(entry.target);
-        }
-      }),
-      { rootMargin: "0px 0px -8% 0px", threshold: 0.12 }
-    );
-    cards.forEach((card) => observer.observe(card));
-    return () => observer.disconnect();
-  }, [filteredPosts]);
 
   function moveSpotlight(event: React.PointerEvent<HTMLElement>) {
     const bounds = event.currentTarget.getBoundingClientRect();
