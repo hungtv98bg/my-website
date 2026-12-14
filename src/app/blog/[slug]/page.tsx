@@ -5,6 +5,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteShell } from "@/components/SiteShell";
+import { EmagazineArticle } from "@/components/emagazine/EmagazineArticle";
+import { getEmagazineHtml } from "@/content/emagazine";
 import { blogPosts, getBlogPost } from "@/lib/blog-posts";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -18,6 +20,19 @@ export default async function BlogPostPage({ params }: Props) {
   const post = getBlogPost((await params).slug);
   if (!post) notFound();
   const related = blogPosts.filter((item) => item.slug !== post.slug).slice(0, 2);
+  const relatedSection = <section className="related-posts"><div><span className="eyebrow">Đọc tiếp</span><h2>Có thể bạn quan tâm</h2></div><div className="related-grid">{related.map((item) => <Link href={`/blog/${item.slug}`} key={item.slug}><span>{item.category} · {item.readingTime}</span><strong>{item.title}</strong></Link>)}</div></section>;
+  const emagazineHtml = post.layout === "emagazine" ? getEmagazineHtml(post.slug) : undefined;
+  if (emagazineHtml) {
+    return (
+      <SiteShell>
+        <main className="main-content main-content-wide">
+          <EmagazineArticle html={emagazineHtml} slug={post.slug} />
+          {relatedSection}
+        </main>
+        <SiteFooter />
+      </SiteShell>
+    );
+  }
   return (
     <SiteShell>
       <main className="main-content">
@@ -36,7 +51,7 @@ export default async function BlogPostPage({ params }: Props) {
             </div>
           </div>
         </article>
-        <section className="related-posts"><div><span className="eyebrow">Đọc tiếp</span><h2>Có thể bạn quan tâm</h2></div><div className="related-grid">{related.map((item) => <Link href={`/blog/${item.slug}`} key={item.slug}><span>{item.category} · {item.readingTime}</span><strong>{item.title}</strong></Link>)}</div></section>
+        {relatedSection}
       </main>
       <SiteFooter />
     </SiteShell>

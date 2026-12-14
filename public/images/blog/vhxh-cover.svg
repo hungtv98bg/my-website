@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440" width="1200" height="880" role="img" aria-label="Minh họa: lũy tre làng với những đôi mắt nhìn qua kẽ lá và mái nhà san sát phía sau">
+   <defs>
+    <g id="st"><rect x="-7" y="0" width="14" height="440" rx="5" fill="#2f6b48"/><rect x="-7" y="0" width="5" height="440" fill="#3f8559"/><g fill="#1f4f36"><rect x="-8" y="70" width="16" height="5" rx="2"/><rect x="-8" y="160" width="16" height="5" rx="2"/><rect x="-8" y="250" width="16" height="5" rx="2"/><rect x="-8" y="340" width="16" height="5" rx="2"/></g></g>
+    <path id="lf" d="M0 0 C18 -10 44 -8 60 0 C44 8 18 10 0 0Z"/>
+    <g id="ey"><ellipse rx="17" ry="10" fill="#f5f1e6"/><circle r="6" fill="#13201a"/><circle cx="2" cy="-2" r="1.8" fill="#fff"/></g>
+   </defs>
+   <rect width="600" height="440" fill="#123a2b"/>
+   <circle cx="470" cy="90" r="46" fill="#d23a26"/>
+   <g fill="#0b2a1e">
+    <path d="M20 250 L90 190 L160 250Z"/><path d="M130 250 L210 180 L290 250Z"/><path d="M250 250 L330 195 L410 250Z"/><path d="M370 250 L450 185 L530 250Z"/><path d="M480 250 L550 200 L620 250Z"/>
+    <rect x="35" y="248" width="110" height="60"/><rect x="148" y="248" width="125" height="60"/><rect x="268" y="248" width="125" height="60"/><rect x="388" y="248" width="125" height="60"/><rect x="497" y="248" width="110" height="60"/>
+   </g>
+   <g fill="#7fae5c" opacity=".9">
+    <use href="#lf" transform="translate(40 140) rotate(-30)"/><use href="#lf" transform="translate(120 110) rotate(-160)"/><use href="#lf" transform="translate(160 150) rotate(-20)"/><use href="#lf" transform="translate(250 120) rotate(-150)"/><use href="#lf" transform="translate(300 160) rotate(-35)"/><use href="#lf" transform="translate(380 130) rotate(-145)"/><use href="#lf" transform="translate(420 170) rotate(-25)"/><use href="#lf" transform="translate(520 150) rotate(-155)"/><use href="#lf" transform="translate(560 190) rotate(-30)"/>
+   </g>
+   <g transform="translate(0 70)"><use href="#st" x="30"/><use href="#st" x="62"/><use href="#st" x="130"/><use href="#st" x="160"/><use href="#st" x="228"/><use href="#st" x="262"/><use href="#st" x="330"/><use href="#st" x="362"/><use href="#st" x="430"/><use href="#st" x="460"/><use href="#st" x="530"/><use href="#st" x="565"/></g>
+   <g transform="translate(0 40)"><use href="#st" x="96" transform="scale(1 1)"/><use href="#st" x="196"/><use href="#st" x="296"/><use href="#st" x="396"/><use href="#st" x="496"/></g>
+   <g fill="#5c8f45">
+    <use href="#lf" transform="translate(96 60) rotate(-140)"/><use href="#lf" transform="translate(196 70) rotate(-35)"/><use href="#lf" transform="translate(296 55) rotate(-145)"/><use href="#lf" transform="translate(396 66) rotate(-30)"/><use href="#lf" transform="translate(496 58) rotate(-150)"/><use href="#lf" transform="translate(70 95) rotate(-10)"/><use href="#lf" transform="translate(345 92) rotate(-170)"/>
+   </g>
+   <use href="#ey" x="113" y="300"/><use href="#ey" x="146" y="300"/>
+   <use href="#ey" x="313" y="330"/><use href="#ey" x="346" y="330"/>
+   <use href="#ey" x="513" y="290"/><use href="#ey" x="546" y="290"/>
+   <use href="#ey" x="213" y="380"/><use href="#ey" x="246" y="380"/>
+   <use href="#ey" x="413" y="395"/><use href="#ey" x="446" y="395"/>
+   <g font-family="Be Vietnam Pro, Arial, sans-serif" font-weight="800" font-size="15">
+    <g transform="translate(150 226)"><rect x="0" y="-22" width="112" height="32" rx="16" fill="#f5f1e6"/><path d="M14 8 L6 22 L28 9Z" fill="#f5f1e6"/><text x="56" y="-1" text-anchor="middle" fill="#13201a">nghe nói…</text></g>
+   </g>
+   <g font-family="Be Vietnam Pro, Arial, sans-serif" font-weight="800" font-size="15">
+    <g transform="translate(372 270)"><rect x="0" y="-22" width="124" height="32" rx="16" fill="#d23a26"/><path d="M100 8 L112 22 L88 9Z" fill="#d23a26"/><text x="62" y="-1" text-anchor="middle" fill="#fff">đùa thôi mà!</text></g>
+   </g>
+  </svg>

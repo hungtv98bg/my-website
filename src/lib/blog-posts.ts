@@ -9,11 +9,27 @@ export interface BlogPost {
   image: string;
   imageAlt: string;
   featured?: boolean;
+  /** "emagazine": bài long-form có bố cục riêng, nội dung nằm ở src/content/emagazine. */
+  layout?: "article" | "emagazine";
   tags: string[];
   content: Array<{ heading?: string; paragraphs: string[]; code?: string }>;
 }
 
 export const blogPosts: BlogPost[] = [
+  {
+    slug: "van-hoa-rieng-tu-ca-nhan-viet-nam",
+    title: "Tại sao Việt Nam có văn hóa riêng tư cá nhân rất thấp",
+    excerpt: "eMagazine 6 chương về văn hóa làng xã, ranh giới cá nhân và cái giá của một xã hội coi đời tư là chuyện chung.",
+    category: "Văn hóa",
+    date: "2026-12-14",
+    dateLabel: "14.12.2026",
+    readingTime: "25 phút đọc",
+    image: "/images/blog/vhxh-cover.svg",
+    imageAlt: "Minh họa lũy tre làng với những đôi mắt nhìn qua kẽ lá",
+    layout: "emagazine",
+    tags: ["eMagazine", "Văn hóa", "Quyền riêng tư", "Xã hội"],
+    content: [],
+  },
   {
     slug: "thiet-ke-rest-api-de-mo-rong",
     title: "Thiết kế REST API để không phải đập đi xây lại",
