@@ -11,6 +11,7 @@ const navItems = [
   ["🧩", "Kỹ năng", "/#ky-nang"],
   ["🎓", "Học vấn", "/#hoc-van"],
   ["✍️", "Blog", "/blog"],
+  ["📚", "Kho tri thức", "/tri-thuc"],
   ["✉️", "Liên hệ", "/#lien-he"],
 ] as const;
 
